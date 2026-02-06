@@ -1,0 +1,27 @@
+{
+  "name": "email-aggregator",
+  "version": "1.0.0",
+  "description": "Multi-account email aggregation system",
+  "type": "module",
+  "scripts": {
+    "db:init": "tsx src/lib/db/init.ts",
+    "db:verify": "tsx src/lib/db/verify.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "email",
+    "aggregator",
+    "imap",
+    "smtp"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^12.6.2"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^25.2.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
